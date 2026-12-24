@@ -222,3 +222,15 @@ footer a:last-child{color:#e3c58a}
 .result-card p{font-size:13px;color:#786d60;margin:7px 0}
 .result-card strong{font-size:12px;color:#68462f}
 @media(max-width:760px){.results-grid{grid-template-columns:1fr}.result-photo{height:190px}}
+
+/* Site-wide school notifications board */
+.notice-board{max-width:1120px;margin:34px auto;padding:28px 30px;background:#f1f5ef;border:1px solid #dce6dc;border-left:4px solid #64877e}
+.notice-board-heading{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.notice-bell{width:42px;height:42px;display:grid;place-items:center;background:#fffefa;border:1px solid #dce6dc;border-radius:50%;font-size:19px}
+.notice-board .eyebrow{margin:0 0 3px;color:#64877e}
+.notice-board h2{font:600 25px var(--serif);margin:0;color:#203b4a}
+.notice-item{display:flex;gap:20px;padding:16px 0;border-top:1px solid #dce6dc}
+.notice-date{min-width:120px;font-size:10px;font-weight:700;letter-spacing:.12em;color:#8b6548;padding-top:3px}
+.notice-item strong{color:#203b4a;font-size:14px}
+.notice-item p{margin:4px 0 0;color:#68777a;font-size:13px}
+@media(max-width:760px){.notice-board{margin:20px 16px;padding:20px}.notice-item{display:block}.notice-date{display:block;margin-bottom:6px}}
