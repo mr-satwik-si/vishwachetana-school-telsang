@@ -209,3 +209,16 @@ footer a:last-child{color:#e3c58a}
 .intro .decor-line{background:#8a9e8f}
 .intro-body>p{color:#4f5d56}
 .intro-body .muted{color:#748078}
+
+/* Results gallery */
+.results-gallery{background:#f8f4ec}
+.results-year-heading{margin:34px 0 18px;border-bottom:1px solid #e5d8c6;padding-bottom:14px}
+.results-year-heading span,.result-year{font-size:10px;letter-spacing:.14em;color:#8b6548;font-weight:700}
+.results-year-heading h3{font:600 25px var(--serif);margin:5px 0;color:#3f2b20}
+.results-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:24px}
+.result-card{background:#fffdfa;border:1px solid #e9dfd0;padding:20px;color:#302820}
+.result-photo{height:175px;margin-bottom:17px;background:#eee3d1;border:1px dashed #c7b397;display:flex;align-items:center;justify-content:center;text-align:center;color:#786d60;font-size:13px;line-height:1.7}
+.result-card h3{font:600 21px var(--serif);margin:8px 0;color:#3f2b20}
+.result-card p{font-size:13px;color:#786d60;margin:7px 0}
+.result-card strong{font-size:12px;color:#68462f}
+@media(max-width:760px){.results-grid{grid-template-columns:1fr}.result-photo{height:190px}}
