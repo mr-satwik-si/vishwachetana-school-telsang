@@ -37,3 +37,13 @@ footer{background:#302218;color:#e5d9ca;padding:30px 7%;display:flex;align-items
 .school-detail-info strong{font:22px var(--serif);color:var(--brown-deep)}
 .school-back{display:inline-flex;margin-top:25px;color:#fff;text-decoration:none;border-bottom:1px solid #e1c59a;padding-bottom:5px;font-size:12px}
 @media(max-width:680px){.school-detail-hero{padding:70px 7%}.school-detail-info{grid-template-columns:1fr;padding:50px 7%}}
+
+/* Individual school photo galleries */
+.gallery-intro{max-width:620px;color:var(--muted);font-size:13px;margin:-5px 0 30px}
+.school-gallery{background:var(--paper)}
+.school-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.school-photo-placeholder{min-height:205px;background:var(--cream);border:1px dashed #cdb99e;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px;color:var(--brown)}
+.school-photo-placeholder>span{font:24px var(--serif);color:#b99a72;margin-bottom:10px}
+.school-photo-placeholder strong{font:21px var(--serif);color:var(--brown-deep)}
+.school-photo-placeholder small{font-size:11px;color:var(--muted);margin-top:7px}
+@media(max-width:680px){.school-gallery-grid{grid-template-columns:1fr}}
