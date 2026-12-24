@@ -178,3 +178,25 @@ footer a:last-child{color:#e3c58a}
  .hero{background-position:58% center!important;
   background-image:linear-gradient(90deg,rgba(24,48,61,.80),rgba(24,48,61,.58)),url("images/school-building.webp")!important}
 }
+
+/* Ensure the school building photo loads at the exact homepage hero location */
+.hero{
+  background-color:#203b4a !important;
+  background-image:
+    linear-gradient(90deg,rgba(24,48,61,.76) 0%,rgba(24,48,61,.60) 42%,rgba(24,48,61,.20) 100%),
+    url("/vishwachetana-school-telsang/images/school-building.webp") !important;
+  background-repeat:no-repeat !important;
+  background-size:cover !important;
+  background-position:center 48% !important;
+}
+.hero:after{display:none!important}
+.hero-campus-photo{display:none!important}
+.campus-photo-full{display:none!important}
+@media(max-width:680px){
+ .hero{
+  background-image:
+   linear-gradient(90deg,rgba(24,48,61,.78),rgba(24,48,61,.52)),
+   url("/vishwachetana-school-telsang/images/school-building.webp") !important;
+  background-position:58% center !important;
+ }
+}
