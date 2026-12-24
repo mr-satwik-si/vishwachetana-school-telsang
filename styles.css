@@ -118,3 +118,11 @@ footer a:last-child{color:#e3c58a}
  .hero:after{width:100%;height:100%;background:linear-gradient(90deg,rgba(32,59,74,.96),rgba(32,59,74,.62))}
  .hero-content{max-width:100%}
 }
+
+/* Show the complete original school photograph without cropping */
+.hero-campus-photo{display:none!important}
+.hero:after{background:linear-gradient(90deg,#203b4a 0%,rgba(32,59,74,.96) 12%,rgba(32,59,74,.68) 43%,rgba(32,59,74,.08) 100%)}
+.campus-photo-full{position:relative;width:100%;background:#f1f5ef;overflow:hidden}
+.campus-photo-full img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center}
+.campus-photo-full p{position:absolute;right:clamp(18px,5vw,72px);bottom:clamp(14px,3vw,32px);margin:0;padding:10px 16px;background:rgba(32,59,74,.88);color:#fbfaf6;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:680px){.campus-photo-full img{width:100%;height:auto}.campus-photo-full p{font-size:10px;right:12px;bottom:12px}}
