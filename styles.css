@@ -200,3 +200,12 @@ footer a:last-child{color:#e3c58a}
   background-position:58% center !important;
  }
 }
+
+/* Soft sage background for the institution introduction section */
+.intro{
+ background:#e9eee8 !important;
+}
+.intro .eyebrow{color:#647b70}
+.intro .decor-line{background:#8a9e8f}
+.intro-body>p{color:#4f5d56}
+.intro-body .muted{color:#748078}
