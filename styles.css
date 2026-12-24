@@ -158,3 +158,23 @@ footer a:last-child{color:#e3c58a}
  .hero:after{background:linear-gradient(90deg,rgba(24,48,61,.78),rgba(24,48,61,.50))!important}
  .hero-content{max-width:100%}
 }
+
+/* Final hero treatment: campus photo is the section background itself */
+.hero{
+ position:relative;
+ isolation:isolate;
+ background-image:
+  linear-gradient(90deg,rgba(24,48,61,.78) 0%,rgba(24,48,61,.62) 42%,rgba(24,48,61,.22) 100%),
+  url("images/school-building.webp") !important;
+ background-size:cover !important;
+ background-position:center center !important;
+ background-repeat:no-repeat !important;
+}
+.hero-campus-photo{display:none!important}
+.hero:after{display:none!important}
+.hero:before{z-index:0}
+.hero-content,.hero-side-note{position:relative;z-index:2}
+@media(max-width:680px){
+ .hero{background-position:58% center!important;
+  background-image:linear-gradient(90deg,rgba(24,48,61,.80),rgba(24,48,61,.58)),url("images/school-building.webp")!important}
+}
