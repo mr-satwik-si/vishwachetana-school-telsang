@@ -184,7 +184,7 @@ footer a:last-child{color:#e3c58a}
   background-color:#203b4a !important;
   background-image:
     linear-gradient(90deg,rgba(24,48,61,.76) 0%,rgba(24,48,61,.60) 42%,rgba(24,48,61,.20) 100%),
-    url("/vishwachetana-school-telsang/images/school-building.webp") !important;
+    url("images/school-building.webp") !important;
   background-repeat:no-repeat !important;
   background-size:cover !important;
   background-position:center 48% !important;
@@ -196,7 +196,7 @@ footer a:last-child{color:#e3c58a}
  .hero{
   background-image:
    linear-gradient(90deg,rgba(24,48,61,.78),rgba(24,48,61,.52)),
-   url("/vishwachetana-school-telsang/images/school-building.webp") !important;
+   url("images/school-building.webp") !important;
   background-position:58% center !important;
  }
 }
