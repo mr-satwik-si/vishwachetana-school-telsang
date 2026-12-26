@@ -258,3 +258,9 @@ footer .brand-logo{width:46px;height:46px;flex-basis:46px}
 .main-gallery-placeholder small{font-size:11px;color:#68777a;margin-top:6px}
 @media(max-width:760px){.main-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.main-gallery-heading{align-items:flex-start}}
 @media(max-width:480px){.main-gallery-grid{grid-template-columns:1fr}.main-gallery-placeholder{min-height:145px}.main-gallery-heading{display:block}.main-gallery-heading>a{display:inline-block;margin-top:14px}}
+
+
+/* Real classroom photos in the shared homepage gallery */
+.main-gallery-photo{margin:0;min-width:0;overflow:hidden;background:#fff;border:1px solid #dce6dc}
+.main-gallery-photo img{display:block;width:100%;height:175px;object-fit:cover}
+.main-gallery-photo figcaption{padding:12px 14px;font:600 15px var(--serif);color:#203b4a}
